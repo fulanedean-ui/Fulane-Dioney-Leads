@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fulane Dioney Leads - Agência de Prospecção</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #02030a;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #15181a, #6366f1);
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 500px;
+  opacity: 0.9;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #22c55e;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #16a34a;
+}
+
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  width: 260px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: #334155;
+}
+
+form input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 15px;
+}
+
+form button {
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  padding: 30px;
+  background: #020617;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  color: white;
+}
+
+@media(max-width: 768px){
+  .hero h2 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fulane Dioney Leads</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contact">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Conseguimos Clientes Para o Seu Negócio</h2>
+  <p>Ajudamos empresas a gerar clientes todos os dias com estratégias modernas de marketing digital.</p>
+  <a href="#contact" class="btn">Começar Agora</a>
+</section>
+
+<section class="section" id="servicos">
+  <h2>Nossos Serviços</h2>
+  <div class="cards">
+    <div class="card">Geração de Leads</div>
+    <div class="card">Captação de Clientes</div>
+    <div class="card">Automação de Vendas</div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>Receba Mais Clientes</h2>
+  <p>Deixe seus dados e entraremos em contacto.</p>
+  <form action="enviar.php" method="POST">
+    <input type="text" name="nome" placeholder="Seu Nome" required><br>
+    <input type="email" name="email" placeholder="Seu Email" required><br>
+    <button class="btn">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fulane Dioney Leads. Todos os direitos reservados.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/258834687150" target="_blank"></a>
+
+</body>
+</html>
